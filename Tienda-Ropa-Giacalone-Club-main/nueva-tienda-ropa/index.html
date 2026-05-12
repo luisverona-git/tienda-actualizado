@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giacalone Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="logo">GIACALONE <span>CLUB</span></div>
+        <nav class="main-nav">
+            <a href="#nuevo">Nuevo</a>
+            <a href="#poleras">Poleras</a>
+            <a href="#pantalones">Pantalones</a>
+            <a href="#zapatillas">Zapatillas</a>
+            <a href="#contacto-info">Contacto</a>
+        </nav>
+        <button class="cart-button" onclick="toggleCart()">🛒 <span id="cart-count">0</span></button>
+    </header>
+
+    <section class="hero" id="nuevo">
+        <div class="hero-content">
+            <p class="eyebrow">NUEVA COLECCIÓN</p>
+            <h1>Estilo limpio. Presencia fuerte.</h1>
+            <p class="hero-text">Explora prendas esenciales con una línea urbana refinada y combinaciones pensadas para destacar sin exceso.</p>
+            <a href="#catalogo" class="hero-btn">Ver selección</a>
+        </div>
+    </section>
+
+    <section class="category-strip">
+        <div>Poleras premium</div>
+        <div>Pantalones urbanos</div>
+        <div>Zapatillas de temporada</div>
+    </section>
+
+    <section class="catalog" id="catalogo">
+        <h2>Piezas destacadas</h2>
+        <div class="products-grid">
+            <article class="product-card" id="poleras">
+                <div class="product-image placeholder">Polera</div>
+                <h3>Polera Core Fit</h3>
+                <p class="product-price">$18.990</p>
+                <div class="size-section">
+                    <p class="product-meta">Talla:</p>
+                    <div class="size-options">
+                        <button type="button" class="size-btn" onclick="selectSize(this)">XS</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">S</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">M</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">L</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">XL</button>
+                    </div>
+                    <button type="button" class="size-guide-trigger" onclick="openGuide('poleras')">Ver guía de tallas</button>
+                </div>
+                <button onclick="addToCart(this, 'Polera Core Fit', 18990)">Añadir al carrito</button>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image placeholder">Polera</div>
+                <h3>Polera Signature Line</h3>
+                <p class="product-price">$21.990</p>
+                <div class="size-section">
+                    <p class="product-meta">Talla:</p>
+                    <div class="size-options">
+                        <button type="button" class="size-btn" onclick="selectSize(this)">XS</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">S</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">M</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">L</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">XL</button>
+                    </div>
+                    <button type="button" class="size-guide-trigger" onclick="openGuide('poleras')">Ver guía de tallas</button>
+                </div>
+                <button onclick="addToCart(this, 'Polera Signature Line', 21990)">Añadir al carrito</button>
+            </article>
+
+            <article class="product-card" id="pantalones">
+                <div class="product-image placeholder">Pantalón</div>
+                <h3>Pantalón Street Form</h3>
+                <p class="product-price">$29.990</p>
+                <div class="size-section">
+                    <p class="product-meta">Talla (W/L):</p>
+                    <div class="size-options">
+                        <button type="button" class="size-btn" onclick="selectSize(this)">28/30</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">30/32</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">32/34</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">34/36</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">36/38</button>
+                    </div>
+                    <button type="button" class="size-guide-trigger" onclick="openGuide('pantalones')">Ver guía de tallas en cm</button>
+                </div>
+                <button onclick="addToCart(this, 'Pantalón Street Form', 29990)">Añadir al carrito</button>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image placeholder">Pantalón</div>
+                <h3>Pantalón Cargo Axis</h3>
+                <p class="product-price">$34.990</p>
+                <div class="size-section">
+                    <p class="product-meta">Talla (W/L):</p>
+                    <div class="size-options">
+                        <button type="button" class="size-btn" onclick="selectSize(this)">28/30</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">30/32</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">32/34</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">34/36</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">36/38</button>
+                    </div>
+                    <button type="button" class="size-guide-trigger" onclick="openGuide('pantalones')">Ver guía de tallas en cm</button>
+                </div>
+                <button onclick="addToCart(this, 'Pantalón Cargo Axis', 34990)">Añadir al carrito</button>
+            </article>
+
+            <article class="product-card" id="zapatillas">
+                <div class="product-image placeholder">Zapatillas</div>
+                <h3>Zapatillas Motion 01</h3>
+                <p class="product-price">$64.990</p>
+                <div class="size-section">
+                    <p class="product-meta">Talla (US Men):</p>
+                    <div class="size-options">
+                        <button type="button" class="size-btn" onclick="selectSize(this)">7</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">7.5</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">8</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">8.5</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">9</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">9.5</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">10</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">10.5</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">11</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">12</button>
+                    </div>
+                    <button type="button" class="size-guide-trigger" onclick="openGuide('zapatillas')">Ver guía de tallas</button>
+                </div>
+                <button onclick="addToCart(this, 'Zapatillas Motion 01', 64990)">Añadir al carrito</button>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image placeholder">Zapatillas</div>
+                <h3>Zapatillas Pulse Street</h3>
+                <p class="product-price">$69.990</p>
+                <div class="size-section">
+                    <p class="product-meta">Talla (US Men):</p>
+                    <div class="size-options">
+                        <button type="button" class="size-btn" onclick="selectSize(this)">7</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">7.5</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">8</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">8.5</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">9</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">9.5</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">10</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">10.5</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">11</button>
+                        <button type="button" class="size-btn" onclick="selectSize(this)">12</button>
+                    </div>
+                    <button type="button" class="size-guide-trigger" onclick="openGuide('zapatillas')">Ver guía de tallas</button>
+                </div>
+                <button onclick="addToCart(this, 'Zapatillas Pulse Street', 69990)">Añadir al carrito</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="benefit">Envíos a todo Chile</div>
+        <div class="benefit">Cambios por talla</div>
+        <div class="benefit">Selección de temporada</div>
+    </section>
+
+    <section class="contact-reference" id="contacto-info">
+        <div class="breadcrumb">Hogar / Contáctanos</div>
+        <div class="contact-hero-box">
+            <h2>CONTÁCTANOS</h2>
+            <div class="contact-lines">
+                <p>Correo electrónico: service@giacaloneclub.com</p>
+                <p>IG: @giacaloneclub</p>
+                <p>Sitio web: www.giacaloneclub.com</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-reference">
+        <div class="footer-top">
+            <div class="footer-menu">
+                <h3>MENÚ DEL PIE DE PÁGINA</h3>
+                <a href="#">Política de envío</a>
+                <a href="#">Política de devoluciones</a>
+                <a href="#">Política de privacidad</a>
+                <a href="#">Condiciones de servicio</a>
+                <a href="#">Política de reembolso</a>
+                <a href="#contacto-info">Contáctanos</a>
+            </div>
+            <div class="footer-newsletter">
+                <h3>HOJA INFORMATIVA</h3>
+                <p>Obtén acceso a ventas exclusivas para miembros, descuentos y próximos lanzamientos.</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Tu correo electrónico">
+                    <button type="button">→</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-left">
+                <select>
+                    <option>Chile (USD $)</option>
+                    <option>Chile (CLP $)</option>
+                </select>
+                <span>Mercancía Oficial • Desarrollado por Giacalone Club</span>
+            </div>
+            <div class="footer-payments">
+                <span>Aceptamos</span>
+                <div class="payment-badges">
+                    <span>AMEX</span>
+                    <span>DISC</span>
+                    <span>MC</span>
+                    <span>PAYPAL</span>
+                    <span>VISA</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <aside class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h3>Tu carrito</h3>
+            <button onclick="toggleCart()">✕</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <p class="empty-cart">No has agregado productos.</p>
+        </div>
+        <div class="coupon-box">
+            <label for="coupon">Cupón de descuento</label>
+            <div class="coupon-row">
+                <input type="text" id="coupon" placeholder="Ej: GIACA10">
+                <button onclick="applyCoupon()">Aplicar</button>
+            </div>
+            <p id="coupon-message" class="coupon-message"></p>
+            <div class="coupon-available">
+                <span>Disponibles:</span>
+                <small>GIACA10 · CLUB15 · GIAGALONE20 · GIAACLONE30</small>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <p>Subtotal: <strong>$<span id="cart-subtotal">0</span></strong></p>
+            <p>Descuento: <strong>-$<span id="cart-discount">0</span></strong></p>
+            <p class="cart-total-line">Total: <strong>$<span id="cart-total">0</span></strong></p>
+            <button class="checkout-btn" onclick="checkout()">Ir a pagar</button>
+        </div>
+    </aside>
+
+    <div class="guide-modal" id="guide-modal" aria-hidden="true">
+        <div class="guide-overlay" onclick="closeGuide()"></div>
+        <div class="guide-dialog" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+            <div class="guide-header">
+                <div>
+                    <p class="eyebrow guide-eyebrow">GUÍA DE TALLAS</p>
+                    <h2 id="guide-title">Tabla de medidas</h2>
+                </div>
+                <button class="guide-close" onclick="closeGuide()">✕</button>
+            </div>
+            <div id="guide-content" class="guide-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
